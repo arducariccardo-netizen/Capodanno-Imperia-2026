@@ -46,9 +46,9 @@ const firebaseConfig =
   typeof __firebase_config !== 'undefined'
     ? JSON.parse(__firebase_config)
     : {
-        apiKey: 'demo-key',
-        authDomain: 'demo.firebaseapp.com',
-        projectId: 'demo-project',
+        apiKey: 'AIzaSyDvH_A5n25O4A9HaE6pkY60BzUTnbFBxyc',
+        authDomain: 'capodanno-imperia-2026.firebaseapp.com',
+        projectId: 'capodanno-imperia-2026',
       };
 
 const app = initializeApp(firebaseConfig);
